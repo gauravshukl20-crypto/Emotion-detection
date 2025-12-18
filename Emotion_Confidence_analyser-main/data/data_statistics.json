@@ -1,0 +1,36 @@
+{
+  "fer2013": {
+    "status": "Not found"
+  },
+  "audio": {
+    "train": 0,
+    "train_high_confidence": 0,
+    "train_medium_confidence": 0,
+    "train_low_confidence": 0,
+    "val": 0,
+    "val_high_confidence": 0,
+    "val_medium_confidence": 0,
+    "val_low_confidence": 0,
+    "test": 0,
+    "test_high_confidence": 0,
+    "test_medium_confidence": 0,
+    "test_low_confidence": 0
+  },
+  "test_samples": {
+    "video_files": 0,
+    "audio_files": 0
+  },
+  "labels": {
+    "total_entries": 10,
+    "emotions": {
+      "medium": 2,
+      "high": 2,
+      "happy": 1,
+      "sad": 1,
+      "neutral": 1,
+      "angry": 1,
+      "surprised": 1,
+      "low": 1
+    }
+  }
+}

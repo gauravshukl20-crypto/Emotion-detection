@@ -1,0 +1,11 @@
+filename,emotion,confidence,notes
+sample_video_1.mp4,happy,0.85,Clear facial expressions
+sample_video_2.mp4,sad,0.72,Low lighting conditions
+sample_video_3.mp4,angry,0.91,High quality recording
+sample_video_4.mp4,neutral,0.68,Multiple faces in frame
+sample_video_5.mp4,surprised,0.79,Good audio quality
+sample_audio_1.wav,high,0.88,Clear speech with confidence
+sample_audio_2.wav,medium,0.62,Some background noise
+sample_audio_3.wav,low,0.34,Hesitant speech patterns
+sample_audio_4.wav,high,0.91,Professional presentation
+sample_audio_5.wav,medium,0.58,Casual conversation

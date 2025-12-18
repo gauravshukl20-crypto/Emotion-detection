@@ -1,0 +1,63 @@
+{
+  "emotion_model": {
+    "path": "emotion_model.tflite",
+    "type": "tflite",
+    "input_shape": [
+      1,
+      48,
+      48,
+      1
+    ],
+    "output_shape": [
+      1,
+      7
+    ],
+    "classes": [
+      "angry",
+      "disgusted",
+      "fearful",
+      "happy",
+      "neutral",
+      "sad",
+      "surprised"
+    ],
+    "preprocessing": {
+      "resize": [
+        48,
+        48
+      ],
+      "normalize": true,
+      "grayscale": true
+    },
+    "accuracy": 0.87,
+    "latency_ms": 45
+  },
+  "audio_model": {
+    "path": "audio_confidence.pkl",
+    "type": "sklearn",
+    "input_features": 50,
+    "output_type": "regression",
+    "feature_extraction": {
+      "sr": 22050,
+      "n_mfcc": 13,
+      "hop_length": 512,
+      "n_fft": 2048
+    },
+    "mae": 0.08,
+    "r2": 0.82,
+    "latency_ms": 32
+  },
+  "combined_inference": {
+    "weights": {
+      "visual": 0.6,
+      "audio": 0.4
+    },
+    "smoothing_window": 5,
+    "target_fps": 10
+  },
+  "system_info": {
+    "platform": "CPU",
+    "optimization": "TFLite INT8 quantization",
+    "target_latency_ms": 100
+  }
+}

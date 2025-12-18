@@ -1,0 +1,39 @@
+{
+  "audio_processing": {
+    "source": "RAVDESS Dataset",
+    "format": "03-01-<emotion>-<intensity>-<statement>-<repetition>-<actor>.wav",
+    "emotion_mapping": {
+      "01": "neutral",
+      "02": "calm",
+      "03": "happy",
+      "04": "sad",
+      "05": "angry",
+      "06": "fearful",
+      "07": "disgust",
+      "08": "surprised"
+    },
+    "visual_mapping": {
+      "neutral": "neutral",
+      "calm": "neutral",
+      "happy": "happy",
+      "sad": "sad",
+      "angry": "angry",
+      "fearful": "fear",
+      "disgust": "disgust",
+      "surprised": "surprise"
+    },
+    "processed_date": "2025-11-03T10:57:20.128599"
+  },
+  "visual_data": {
+    "source": "Visual Dataset",
+    "emotions": [
+      "angry",
+      "disgust",
+      "fear",
+      "happy",
+      "neutral",
+      "sad",
+      "surprise"
+    ]
+  }
+}

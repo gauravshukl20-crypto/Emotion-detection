@@ -1,0 +1,8 @@
+{
+  "directories": "Checked",
+  "fer2013_dataset": false,
+  "audio_training_data": "Needs attention",
+  "labels_file": true,
+  "test_samples": "Present",
+  "trained_models": "Some present"
+}
